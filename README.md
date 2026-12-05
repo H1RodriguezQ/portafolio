@@ -26,12 +26,12 @@ Un portafolio en 3D donde miles de partículas cambian de forma según el proyec
 ## ✦ Mira cómo se transforma
 
 <div align="center">
-<img src="docs/demo.webp" alt="Recorrido del sitio: al hacer scroll las partículas pasan de esfera a código QR, poste de barbería, onda sísmica, globo, gorra, galaxia y el nombre HENRY" width="100%">
+<img src="docs/demo.webp" alt="Recorrido del sitio: al hacer scroll las partículas pasan de esfera a código QR, poste de barbería, onda sísmica, globo, gorra, burbuja de chat, cinco galaxias y el nombre HENRY" width="100%">
 </div>
 
 Mueve el mouse y las partículas se apartan. Baja con el scroll y se deshacen en un remolino para formar la figura del siguiente proyecto. Cada sección cambia también el color del sitio.
 
-## ✦ Las 8 formas
+## ✦ Las formas
 
 <table>
   <tr>
@@ -43,12 +43,26 @@ Mueve el mouse y las partículas se apartan. Baja con el scroll y se deshacen en
   <tr>
     <td align="center"><img src="docs/formas/ahorcado.webp" alt="Globo terráqueo con puntos dorados"><br><b>Globo con capitales</b><br><sub>El Ahorcado</sub></td>
     <td align="center"><img src="docs/formas/caps.webp" alt="Gorra de seis paneles"><br><b>Gorra</b><br><sub>CAPS Store</sub></td>
-    <td align="center"><img src="docs/formas/mas.webp" alt="Galaxia espiral"><br><b>Galaxia</b><br><sub>Habilidades</sub></td>
+    <td align="center"><img src="docs/formas/klipsale.webp" alt="Burbuja de chat con un check verde"><br><b>Pedido confirmado</b><br><sub>Klipsale</sub></td>
     <td align="center"><img src="docs/formas/contacto.webp" alt="La palabra HENRY hecha de partículas"><br><b>HENRY</b><br><sub>Contacto</sub></td>
   </tr>
 </table>
 
-Ninguna figura es un modelo 3D descargado: todas se calculan con código (fórmulas para la esfera, la onda y la galaxia; una cuadrícula para el QR; un texto dibujado y muestreado para el nombre).
+### Viaje por 5 galaxias: las habilidades
+
+Cada área es una galaxia a pantalla completa con su propio color, sobre un campo de estrellas. Al tocar una habilidad, el sitio te dice en qué proyecto la usé.
+
+<table>
+  <tr>
+    <td align="center" width="20%"><img src="docs/formas/hab-lenguajes.webp" alt="Galaxia espiral dorada de dos brazos"><br><b>Lenguajes</b></td>
+    <td align="center" width="20%"><img src="docs/formas/hab-movil.webp" alt="Galaxia barrada rosa y violeta"><br><b>Móvil y web</b></td>
+    <td align="center" width="20%"><img src="docs/formas/hab-datos.webp" alt="Galaxia espiral violeta de cuatro brazos"><br><b>Datos e IA</b></td>
+    <td align="center" width="20%"><img src="docs/formas/hab-nube.webp" alt="Galaxia de anillo celeste"><br><b>Nube y backend</b></td>
+    <td align="center" width="20%"><img src="docs/formas/hab-calidad.webp" alt="Galaxia espiral verde de tres brazos"><br><b>Calidad y seguridad</b></td>
+  </tr>
+</table>
+
+Ninguna figura es un modelo 3D descargado: todas se calculan con código (fórmulas para la esfera, la onda y las galaxias; una cuadrícula para el QR; un texto dibujado y muestreado para el nombre).
 
 ## ✦ Los proyectos
 
@@ -59,7 +73,8 @@ Ninguna figura es un modelo 3D descargado: todas se calculan con código (fórmu
 | 03 | **Riesgo sísmico de Santander** | Clasifica el riesgo de cada municipio con datos del SGC, DANE y UNGRD | Python · scikit-learn · XGBoost · Streamlit | [Código](https://github.com/H1RodriguezQ/sismos-santander) |
 | 04 | **El Ahorcado de las capitales** | Juego con las 32 capitales de Colombia, por regiones y niveles | JavaScript · Vercel | [Jugar](https://ahorcadocapitales.vercel.app) · [Código](https://github.com/H1RodriguezQ/Ahorcado-capitales) |
 | 05 | **CAPS Store** | Tienda de gorras con página de producto en 3D | Three.js · GSAP | [3D](https://h1rodriguezq.github.io/portafolio/caps-3d/index.html) · [Código](https://github.com/H1RodriguezQ/TiendasGorras) |
-| 06 | **Newton-Raphson** y **CRUD Estudiantes** | Métodos numéricos y una app web de registro | Python · JavaScript | [Newton](https://github.com/H1RodriguezQ/newton-raphson) · [CRUD](https://github.com/H1RodriguezQ/crud-estudiantes) |
+| 06 | **Klipsale** · *en desarrollo* | App de Shopify con agentes por WhatsApp oficial que verifican pedidos contraentrega | TypeScript · React Router · Prisma | — |
+| 07 | **Newton-Raphson** y **CRUD Estudiantes** | Métodos numéricos y una app web de registro | Python · JavaScript | [Newton](https://github.com/H1RodriguezQ/newton-raphson) · [CRUD](https://github.com/H1RodriguezQ/crud-estudiantes) |
 
 ## ✦ Cómo funciona
 
