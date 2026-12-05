@@ -15,7 +15,7 @@ Un portafolio en 3D donde miles de partículas cambian de forma según el proyec
 ![Vercel](https://img.shields.io/badge/Vercel-07080d?style=for-the-badge&logo=vercel&logoColor=e0b25a)
 
 [![Ver en vivo](https://img.shields.io/badge/Ver_en_vivo-e0b25a?style=for-the-badge&logo=googlechrome&logoColor=07080d)](https://h1rodriguezq.github.io/portafolio/)
-[![Gorra 3D](https://img.shields.io/badge/Gorra_en_3D-9b8cff?style=for-the-badge&logo=threedotjs&logoColor=07080d)](https://h1rodriguezq.github.io/portafolio/caps-3d/)
+[![Gorra 3D](https://img.shields.io/badge/Gorra_en_3D-9b8cff?style=for-the-badge&logo=threedotjs&logoColor=07080d)](https://h1rodriguezq.github.io/portafolio/caps-3d/index.html)
 
 [Proyectos](#-los-proyectos) · [Cómo funciona](#-cómo-funciona) · [Verlo en tu PC](#-verlo-en-tu-pc) · [Publicar](#-publicarlo-gratis-en-vercel)
 
@@ -58,7 +58,7 @@ Ninguna figura es un modelo 3D descargado: todas se calculan con código (fórmu
 | 02 | **Tauros Barbería** | Agendamiento de citas en línea con panel de administración | JavaScript · Vercel | [Sitio](https://tauros-barberia-app.vercel.app) · [Código](https://github.com/H1RodriguezQ/tauros-barberia-app) |
 | 03 | **Riesgo sísmico de Santander** | Clasifica el riesgo de cada municipio con datos del SGC, DANE y UNGRD | Python · scikit-learn · XGBoost · Streamlit | [Código](https://github.com/H1RodriguezQ/sismos-santander) |
 | 04 | **El Ahorcado de las capitales** | Juego con las 32 capitales de Colombia, por regiones y niveles | JavaScript · Vercel | [Jugar](https://ahorcadocapitales.vercel.app) · [Código](https://github.com/H1RodriguezQ/Ahorcado-capitales) |
-| 05 | **CAPS Store** | Tienda de gorras con página de producto en 3D | Three.js · GSAP | [3D](caps-3d/) · [Código](https://github.com/H1RodriguezQ/TiendasGorras) |
+| 05 | **CAPS Store** | Tienda de gorras con página de producto en 3D | Three.js · GSAP | [3D](https://h1rodriguezq.github.io/portafolio/caps-3d/index.html) · [Código](https://github.com/H1RodriguezQ/TiendasGorras) |
 | 06 | **Newton-Raphson** y **CRUD Estudiantes** | Métodos numéricos y una app web de registro | Python · JavaScript | [Newton](https://github.com/H1RodriguezQ/newton-raphson) · [CRUD](https://github.com/H1RodriguezQ/crud-estudiantes) |
 
 ## ✦ Cómo funciona
